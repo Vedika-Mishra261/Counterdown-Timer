@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple and beautiful countdown timer to any future date and time.">
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <span class="badge">⏳ Live Countdown</span>
+      <h1>Countdown Timer</h1>
+      <p class="subtitle">
+        Pick a future date and time, start the countdown, and watch every second count down to your moment.
+      </p>
+    </header>
+
+    <section class="panel">
+      <div class="input-group">
+        <label for="target-datetime">Select Target Date &amp; Time</label>
+        <input type="datetime-local" id="target-datetime" aria-describedby="message">
+      </div>
+
+      <div class="button-row">
+        <button type="button" id="start-btn" class="btn btn-primary">Start Countdown</button>
+        <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+      </div>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <div id="status" class="status">
+        <span class="status-dot"></span>
+        <span id="status-text">Timer is not running</span>
+      </div>
+
+      <p id="target-display" class="target-display">No target selected yet</p>
+    </section>
+
+    <section class="countdown" aria-label="Time remaining">
+      <div class="card">
+        <span id="days" class="card-value">00</span>
+        <span class="card-label">Days</span>
+      </div>
+      <div class="card">
+        <span id="hours" class="card-value">00</span>
+        <span class="card-label">Hours</span>
+      </div>
+      <div class="card">
+        <span id="minutes" class="card-value">00</span>
+        <span class="card-label">Minutes</span>
+      </div>
+      <div class="card">
+        <span id="seconds" class="card-value">00</span>
+        <span class="card-label">Seconds</span>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      Made with HTML, CSS &amp; Vanilla JavaScript
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
